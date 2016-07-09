@@ -6,7 +6,7 @@ libipcalc APIs And Utilities
 * [[guess_netmask.3|API-guess_netmask]] - returns minimum subnet mask that include range of ip address
 * [[ip2long.3|API-ip2long]] - convert IPv4 ip address to 32bit positive integer
 * [[is_ipv4.3|API-is_ipv4]] - validate IPv4 address or domain name
-* [[long2ip.3|API-long2ip]]
+* [[long2ip.3|API-long2ip]] - convert Long IP(32bit positive integer) to IPv4 dotted ip address
 * [[long2prefix.3|API-long2prefix]]
 * [[network.3|API-network]]
 * [[prefix2long.3|API-prefix2long]]
