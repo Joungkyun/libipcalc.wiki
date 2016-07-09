@@ -2,7 +2,7 @@ libipcalc APIs And Utilities
 ====
 
 ## 1. APIs
-* [[broadcast.3|API-broadcast]]
+* [[broadcast.3|API-broadcast]] - returns broadcast address with IP and network mask
 * [[guess_netmask.3|API-guess_netmask]]
 * [[ip2long.3|API-ip2long]]
 * [[is_ipv4.3|API-is_ipv4]]
