@@ -10,7 +10,7 @@ libipcalc APIs And Utilities
 * [[long2prefix.3|API-long2prefix]]
 * [[network.3|API-network]]
 * [[prefix2long.3|API-prefix2long]]
-* [[valid_ip_address.3|API-valid_ip_address]] - ***dprecated***. see also ***[[is_ipv4.3|API-is_ipv4]*** api
+* [[valid_ip_address.3|API-valid_ip_address]] - ***dprecated***. see also ***[[is_ipv4.3|API-is_ipv4]]*** api
 
 ## 2. Utilities
 * [[ip2long.1|Command-ip2long]]
