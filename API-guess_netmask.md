@@ -48,3 +48,6 @@ Report to https://github.com/Joungkyun/libipcalc/issues
 Copyright (c) 2016 JoungKyun.Kim &lt;http://oops.org&gt;
 
 This api is follows ***LGPL*** 2.1
+
+## SEE ALSO
+[[ip2long.3|API-ip2long]], [[long2ip.3|API-long2ip]]
