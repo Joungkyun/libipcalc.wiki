@@ -18,7 +18,7 @@ short valid_ip_address (char * address, char * err)
 ***valid_ip_address*** API checks whether IPv4 address or domain name is valid or invalid.
 If 1st argument value is domain name, this value is converted IPv4 address.
 
-This api is ***deprecated*** on 1.0.3, and replace ***is_ipv4*** api that has same proto type.
+This api is ***deprecated*** on 1.0.3, and replace ***[[is_ipv4|API-is_ipv4]]*** api that has same proto type.
 
 ## RETURN VALUE
 
