@@ -18,7 +18,8 @@ unsigned long * broadcast (unsigned long ip, unsigned long mask)
 
 ## RETURN VALUE
 
-if success, returns 32bit positive integer(unsigned long), and fails, returns 0.
+return 32 bit positive integers***"(unsigned long)"*** on success, and returns ***0*** on fails.
+
 
 ## EXAMPLE
 
