@@ -1,6 +1,3 @@
-long2prefix API
-====
-
 ## NAME
 
 ***long2prefix*** - Converts 32bit positive integer netmask to decimical prefix
