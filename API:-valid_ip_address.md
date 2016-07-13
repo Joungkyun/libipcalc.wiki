@@ -1,6 +1,3 @@
-valid_ip_address API
-====
-
 ## NAME
 
 ***valid_ip_address*** - validate IPv4 address or domain name
