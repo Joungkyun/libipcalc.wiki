@@ -1,6 +1,3 @@
-is_ipv4 API
-====
-
 ## NAME
 
 ***is_ipv4*** - validate IPv4 address or domain name
