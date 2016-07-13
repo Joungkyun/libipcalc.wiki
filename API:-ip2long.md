@@ -1,6 +1,3 @@
-ip2long API
-====
-
 ## NAME
 
 ***ip2long*** - convert IPv4 ip address to 32bit positive integer
