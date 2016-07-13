@@ -1,6 +1,3 @@
-prefix2long API
-====
-
 ## NAME
 
 ***prefix2long*** - converts network prefix to long mask
