@@ -1,6 +1,3 @@
-network API
-====
-
 ## NAME
 
 ***network*** - retuns network address for ip address and network mask
