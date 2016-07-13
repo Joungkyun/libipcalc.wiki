@@ -1,6 +1,3 @@
-long2ip API
-====
-
 ## NAME
 
 ***long2ip*** - convert Long IP(32bit positive integer) to IPv4 dotted ip address.
