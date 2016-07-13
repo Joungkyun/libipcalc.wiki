@@ -1,6 +1,3 @@
-guess_netmask API
-====
-
 ## NAME
 
 ***guess_netmask*** - returns minimum subnet mask that include range of ip address.
