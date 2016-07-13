@@ -1,6 +1,3 @@
-Boradcast API
-===
-
 ## NAME
 ***broadcast*** - returns broadcast address with IP and network mask
 
