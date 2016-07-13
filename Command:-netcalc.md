@@ -1,6 +1,3 @@
-netcalc
-====
-
 ## NAME
 
 ***netcalc*** - Caculating utility for network
