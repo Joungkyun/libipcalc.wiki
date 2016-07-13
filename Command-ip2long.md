@@ -1,6 +1,3 @@
-ip2long
-====
-
 ## NAME
 
 ***ip2long*** - convert between 32bit positive integer and IPv4 dotted address
